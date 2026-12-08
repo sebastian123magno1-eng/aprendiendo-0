@@ -1,0 +1,1 @@
+este mono repo se trata de aprender desde cero todos los fundamente de programacion
