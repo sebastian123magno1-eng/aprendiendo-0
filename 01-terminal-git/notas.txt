@@ -1,0 +1,2 @@
+1. git add, ayuda agregar los ficheros nuevos para agregarlos antes de hacer commit 
+2. git commit, sirve para guardar una foto de los cambios hechos en ese momento
